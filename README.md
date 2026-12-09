@@ -1,4 +1,4 @@
-# Methods of Textual Data Analysis (MTDA)
+# Methods of Textual Data Analysis
 
 Lab notebooks from the *Methods of Textual Data Analysis* course: nine assignments, from classic NLP (n-grams, string search, edit distance, inverted indexes, TF-IDF, index compression) to neural methods (cross-lingual embeddings, word2vec CBOW, a Transformer for summarization).
 
