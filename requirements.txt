@@ -1,0 +1,17 @@
+jupyter
+ipykernel
+nltk
+numpy
+pandas
+matplotlib
+seaborn
+fasttext
+spacy
+datasets
+scikit-learn
+torch --index-url https://download.pytorch.org/whl/cu128
+evaluate
+transformers
+py7zr
+rouge_score
+absl-py
